@@ -1,1 +1,3 @@
-Welcome to the jevrc wiki!
+## [[EvrcCard]]
+## [[Files]]
+## [[Tags]]
