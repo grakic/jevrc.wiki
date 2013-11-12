@@ -1,4 +1,3 @@
-## Files
     EF.Registration_A (D0 01)
     EF.Registration_B (D0 01)
     EF.Registration_C (D0 21)
