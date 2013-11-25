@@ -28,7 +28,7 @@ Tag | Polje | Značenje | Grupa | Dužina
 71.A5.92	| fuel_type	 |Vrsta goriva ili pogona |	A	 |100
 71.93	| power_weight_ratio |	Odnos snaga/masa u kg/kW (samo za motocikle)	 |A	 |20
 71.8C	| mass |	Masa	 |A	 | 
-71.A4.8B	| max_permissible_laden_mass |	Najveća dozvoljena masa |	 |A	
+71.A4.8B	| max_permissible_laden_mass |	Najveća dozvoljena masa |A	 |	
 71.8F	| type_approval_number	 |Homologacijska oznaka	 |A	 |50
 71.A6.94	| seats_number	 |Broj mesta za sedenje uključujući i mesto vozača	 |A	 |20
 71.A6.95	| standing_places_number |	Broj mesta za stajanje	 |A |	20
