@@ -19,7 +19,7 @@ Tag | Polje | Značenje | Grupa | Dužina
 71.82	| first_registration_date |	Datum prve registracije	 |A	 | YYYYMMDD
 72.C5	| production_year |	Godina proizvodnje |	C	 |YYYY
 71.A3.87	| make	 |Marka |	A	 |100
-71.A3.88	| type |	Tip	A	 |100
+71.A3.88	| type |	Tip|	A	 |100
 71.A3.89	| commercial_description |	Komercijalna oznaka (model) |	A	 |100
 71.8A	| id_number	 |Broj šasije |	A	 |100
 71.81	| registration_number	 |Registarski broj vozila |	A	 |20
