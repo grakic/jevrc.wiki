@@ -1,4 +1,4 @@
-Dužina i format su navedeni informativno, prema [dostupnoj dokumentaciji za API](http://www.mup.gov.rs/cms_cir/dokumenta.nsf/registracija-citac-saobracajne.h) čiača saobraćajne dozvole za Windows koju je objavio MUP.
+Dužina i format su navedeni informativno, prema [dostupnoj dokumentaciji za API](http://www.mup.gov.rs/cms_cir/dokumenta.nsf/registracija-citac-saobracajne.h) čitača saobraćajne dozvole za Windows koju je objavio MUP.
 
 ## Podaci o dokumentu
 
