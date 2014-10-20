@@ -24,8 +24,8 @@ Giesecke & Devrient SmartCafe Expert 32K v2.0 #2
 See [PCSC Smart Card List](http://ludovic.rousseau.free.fr/softwares/pcsc-tools/smartcard_list.txt)
 
 <br/>
-### Serbian eVRC AID
+### Serbian eVRC AIDs
 
-    A0 00 00 00 77 01 08 00 07 00 00 FE 00 00 AD F2
+[see the code](https://github.com/grakic/jevrc/blob/master/jevrc/src/main/java/net/devbase/jevrc/EvrcCard.java#L113)
 
 AID must be selected with P2=0x0C (don't give me additional info) [(ref)](http://stackoverflow.com/questions/14926559/can-not-select-file-on-iso-7816-4-smartcard)
