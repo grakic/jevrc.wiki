@@ -39,6 +39,8 @@ Tag | Polje | Značenje | Grupa | Dužina
 72.C1	| owner_change_restriction	 |Zabrana otuđenja vozila do	 |C	 |200
 72.C4	| load	 |Nosivost vozila	 |C	 |20
 
+Polje vehicle_category ima sledeće moguće vrednosti: MOTORCIKL, PUTNIČKO VOZILO, AUTOBUS, TERETNO VOZILO, TRAKTOR, PRIKLJUČNO VOZILO, RADNA MAŠINA, MOTOKULTIVATOR, VUČNO VOZILO TURISTIČKOG VOZA, PRIKLJUČNO VOZILO TURISTIČKOG VOZA, MOPED, LAKI TRICIKL, TEŠKI TRICIKL, LAKI ČETVOROCIKL, TEŠKI ČETVOROCIKL, TROLEJBUS, PRIKLJUČNO VOZILO ZA TRAKTOR
+
 ## Podaci o vlasniku i korisniku vozila
 
 Tag | Polje | Značenje | Grupa | Dužina
